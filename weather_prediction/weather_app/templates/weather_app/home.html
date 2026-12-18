@@ -1,0 +1,12 @@
+{% extends "weather_app/base.html" %}
+{% block title %}Home — ClimaCast ML{% endblock %}
+{% block content %}
+<div class="p-5 mb-4 bg-white border rounded-4">
+  <h1 class="display-6 fw-bold">Weather Prediction Using Machine Learning</h1>
+  <p class="lead text-secondary">
+    Forecast temperature, humidity, rainfall, wind speed, and atmospheric pressure using historical weather data and time-split Scikit-learn regression models.
+  </p>
+  <a href="{% url 'predict' %}" class="btn btn-primary me-2">Predict Weather</a>
+  <a href="{% url 'dashboard' %}" class="btn btn-outline-primary">View Analytics Dashboard</a>
+</div>
+{% endblock %}

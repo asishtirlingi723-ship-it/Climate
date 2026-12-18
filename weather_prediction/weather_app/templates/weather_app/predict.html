@@ -1,0 +1,35 @@
+{% extends "weather_app/base.html" %}
+{% block title %}Prediction — ClimaCast ML{% endblock %}
+{% block content %}
+<div class="row g-4">
+  <div class="col-lg-5">
+    <div class="card border shadow-none rounded-4 p-4">
+      <h2 class="h5 fw-bold mb-3">Forecast Parameters</h2>
+      <form id="djangoPredictForm">
+        <div class="mb-3">
+          <label class="form-label small fw-medium">City</label>
+          <select id="citySelect" class="form-select">
+            <option>New York</option>
+            <option>London</option>
+            <option>Tokyo</option>
+            <option>Mumbai</option>
+            <option>Sydney</option>
+            <option>San Francisco</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label small fw-medium">Target Date</label>
+          <input id="dateInput" type="date" class="form-control" value="2026-07-15" required />
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Predict Weather</button>
+      </form>
+      <div id="predictError" class="alert alert-danger mt-3 d-none"></div>
+    </div>
+  </div>
+  <div class="col-lg-7">
+    <div id="predictionOutput" class="card border rounded-4 p-4 bg-white">
+      <h3 class="h6 text-secondary">Select a city and date to view ML predictions.</h3>
+    </div>
+  </div>
+</div>
+{% endblock %}

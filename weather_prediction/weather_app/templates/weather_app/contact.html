@@ -1,0 +1,15 @@
+{% extends "weather_app/base.html" %}
+{% block title %}Contact — ClimaCast ML{% endblock %}
+{% block content %}
+<div class="bg-white border rounded-4 p-5 col-lg-7 mx-auto">
+  <h1 class="h4 fw-bold mb-3">Contact Research Team</h1>
+  <form id="djangoContactForm">
+    <div class="mb-3"><input class="form-control" id="cName" placeholder="Full Name" required /></div>
+    <div class="mb-3"><input class="form-control" id="cEmail" type="email" placeholder="Email" required /></div>
+    <div class="mb-3"><input class="form-control" id="cSubject" placeholder="Subject" required /></div>
+    <div class="mb-3"><textarea class="form-control" id="cMsg" rows="4" placeholder="Message" required></textarea></div>
+    <button class="btn btn-primary" type="submit">Send Message</button>
+    <div id="contactStatus" class="mt-3 small"></div>
+  </form>
+</div>
+{% endblock %}

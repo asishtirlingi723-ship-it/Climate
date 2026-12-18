@@ -1,0 +1,11 @@
+{% extends "weather_app/base.html" %}
+{% block title %}Dashboard — ClimaCast ML{% endblock %}
+{% block content %}
+<h1 class="h3 fw-bold mb-4">Weather Analytics &amp; Model Evaluation</h1>
+<div class="row g-4">
+  <div class="col-md-6"><div class="card p-3"><canvas id="tempChart"></canvas></div></div>
+  <div class="col-md-6"><div class="card p-3"><canvas id="rainChart"></canvas></div></div>
+  <div class="col-md-6"><div class="card p-3"><canvas id="humidityChart"></canvas></div></div>
+  <div class="col-md-6"><div class="card p-3"><canvas id="windChart"></canvas></div></div>
+</div>
+{% endblock %}

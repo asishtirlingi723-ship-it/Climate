@@ -1,0 +1,11 @@
+{% extends "weather_app/base.html" %}
+{% block title %}About — ClimaCast ML{% endblock %}
+{% block content %}
+<div class="bg-white border rounded-4 p-5">
+  <h1 class="h3 fw-bold mb-3">About the Project</h1>
+  <p class="text-secondary">
+    Built with Python, Pandas, NumPy, Scikit-learn, Joblib, Django, Bootstrap 5, and Chart.js.
+    Models are evaluated on a chronological 80/20 split using MAE, MSE, RMSE, and R² Score.
+  </p>
+</div>
+{% endblock %}

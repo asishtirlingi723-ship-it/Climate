@@ -1,0 +1,6 @@
+{
+  "name": "ClimaCast ML — Weather Prediction & Analytics",
+  "description": "Machine learning weather prediction platform using historical meteorological records, time-based train/test splitting, and Linear Regression, Decision Tree, and Random Forest models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
